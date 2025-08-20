@@ -1,0 +1,107 @@
+html {
+    font-family: 'Open Sans', sans-serif;
+}
+
+body{
+    display: flex;
+    background-color: hsl(257, 40%, 49%);
+    background-image: url('../images/bg-desktop.svg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    flex-direction: column;
+    padding: 40px 50px;
+    align-items: center;
+}
+
+/* Header */
+
+.header .menu {
+    display: flex;
+    margin-bottom: 60px;
+    justify-content: start;
+}
+
+.header .menu a .logo {
+    width: 200px;
+}
+
+/* Main */
+
+.main .container{
+    display: flex;
+    gap: 50px;
+}
+
+.main .container .info{
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+}
+
+.main .container .info .title {
+    color: #fff;
+    font-weight: 700;
+    font-size: 40px;
+}
+
+.main .container .info .desc{
+    color: #fff;
+    font-weight: 500;
+    margin-top: 30px;
+}
+
+.main .container .info .register{
+    display: flex;
+    background-color: #fff;
+    width: 180px;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    margin-top: 30px;
+    box-shadow: 1px 1px 5px 0 black;
+    transition: 0.3s;
+}
+
+.main .container .info .register:hover{
+    background-color: hsl(300, 69%, 71%);
+}
+
+.main .container .info .register p{
+    color: hsl(257, 40%, 49%);
+    transition: 0.3s;
+}
+
+.main .container .info .register:hover p{
+    color: #fff;
+}
+
+/* Fotter */
+
+.footer .social {
+    display: flex;
+    margin-top: 30px;
+    justify-content: end;
+    gap: 10px;
+}
+
+.footer .social a{
+    border: 1px solid #fff;
+    padding: 5px;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.footer .social a:hover{
+    border-color: hsl(300, 69%, 71%);
+}
+
+.footer .social .icon{
+    color: #fff;
+    transition: 0.3s;
+}
+
+.footer .social a:hover .icon{
+    color: hsl(300, 69%, 71%);
+}
