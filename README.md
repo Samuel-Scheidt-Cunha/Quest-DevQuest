@@ -12,10 +12,10 @@
 
 ### Funcionalidade Desktop
 
-[<img src="./src/arquivos-readme/DevQuestHTMLCSS.gif" alt="Funcionalidade Desktop">]
+<img src="./src/arquivos-readme/DevQuestHTMLCSS.gif" alt="Funcionalidade Desktop">
 
 ### Funcionalidade Mobile
 
-[<img src="./src/arquivos-readme/DevQuestHTMLCSSmobile.gif" alt="Funcionalidade Mobile">]
+<img src="./src/arquivos-readme/DevQuestHTMLCSSmobile.gif" alt="Funcionalidade Mobile">
 
 ### Para ver o site em si vá para o GitHub Pages deste repositório
